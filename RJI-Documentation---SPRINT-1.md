@@ -10,7 +10,25 @@ RJI Deep Learning technology created to classify an image as good or bad. If the
    Link: http://ec2-52-14-244-154.us-east-2.compute.amazonaws.com/
 
 ## Functional Requirments
-
+1. Use Case Login
+   * Login crendentials, username and password is required to have access to system.
+       * Success
+         If credentials are correct they are redirected to the main page. 
+       * Failure
+         If credentials are incorrect error message is displayed on UI.
+   * New User Sign up, RJI users are able to sign up with the system filling in the required
+     fields which consist of username, password, email, and RJI authentication password.
+     * RJI users can select the sign up tab to create an account but they will need the RJI
+       authentication code which will given to them via professor/staff.
+       * Success
+         If authentication code is correct account will be created and user is redirected to 
+         main page.
+       * Failure
+         If authentication code is incorrect account error message will be displayed on UI.
+2. Use Case New User/Login Setup
+   * 
+3. Use Case Photo Classification
+   * 
 
 ## Database Design
 
