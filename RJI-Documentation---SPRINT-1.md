@@ -132,6 +132,5 @@ ERD
            Designing Database
            Creating AWS ec2 Instant
          * Jay Whang
-           Buidling web application UI
            Researching Deep Learning technology
            Building Python Image classification 
