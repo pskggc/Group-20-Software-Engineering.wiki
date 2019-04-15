@@ -59,19 +59,22 @@ ERD
 ***
 
 ### User Interface Files
-   1.
-   2.
-   3.
-
+   1. index.php - Main welcome page of application
+   2. page1.php - Main function of application
+   3. signup.php - Create a user account
+   4. app.css - Styling sheet 1
+   5. app2.css - Styling sheet 2, signup.php
+ 
 ### Model Files
-   1.
-   2.
-   3.
+   1. signup.inc.php - Creates new user and error checks
+   2. nav.config - basic formating config file for page1.php
+   3. dbh.inc.php - database connection credintials
 
 ### Controller Files 
-   1.
-   2.
-   3.
+   1. uploads.php - upload an image from your machine
+   2. login.php - searches database for user credentials
+   3. logout.php - logout users from application
+
 
 ## Language Fundamentals
 
