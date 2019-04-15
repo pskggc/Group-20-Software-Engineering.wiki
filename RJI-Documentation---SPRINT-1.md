@@ -66,6 +66,18 @@ ERD
     "lnameUsers" TINYTEXT NOT NULL
     )
 ***
+## Stubs - Test
+   ### Login System:
+       Username: Test
+       Password: Pass
+   ### File:
+       login.php - line 37
+   ### Explanation:
+       Database is still in the process of being implemented into the ec2 system. We had issues using sql
+       workbench so we had to change to phpadmin towards then end of the sprint.
+   ### Progress:
+       Implementation is Process
+***
 
 ### User Interface Files
    1. index.php - Main welcome page of application
