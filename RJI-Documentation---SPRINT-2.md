@@ -1,3 +1,5 @@
+https://github.com/computationalmystic/semester-project/blob/master/sprint2.md
+
 # Group-20: RJI Semester Project
 Patrick Kunza, Austin Ibeh, and Jay Whang
 
