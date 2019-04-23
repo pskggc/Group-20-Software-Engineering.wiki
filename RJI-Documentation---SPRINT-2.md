@@ -106,11 +106,10 @@ ERD
       page1.php
       signup.css
    4. Appropriate Unit Testing
-      ### User Login Test - Testing if users can log in to the web application.
-      ### User Creation Test - Testing if new users can create a new account with deep 
-          learning.
-      ### Image Classification Test - Teaching deep learning what is good and bad so it is 
-          then able to make those decisions on its own. 
+      **User Login Test** - Testing if users can log in to the web application.
+      ****User Creation Test**** - Testing if new users can create a new account with deep learning.
+      **Image Classification Test** - Teaching deep learning what is good and bad so it is 
+      then able to make those decisions on its own. 
 
 ## Testing
 1. Unit Testing
