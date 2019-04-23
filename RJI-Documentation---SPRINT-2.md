@@ -106,10 +106,25 @@ ERD
       page1.php
       signup.css
    4. Appropriate Unit Testing
+
       **User Login Test** - Testing if users can log in to the web application.
-      ****User Creation Test**** - Testing if new users can create a new account with deep learning.
+
+      **User Creation Test** - Testing if new users can create a new account with deep learning.
+
       **Image Classification Test** - Teaching deep learning what is good and bad so it is 
       then able to make those decisions on its own. 
 
 ## Testing
-1. Unit Testing
+1. Unit Testing Results
+
+   **User Login Test** - SUCCESS
+     After creating a user and submitting the user's credentials in the username and password 
+     fields we were able to have access to the main application.
+
+   **User Creation Test** - SUCCESS
+     After filling in the required fields to create a user and then submitting user creation 
+     information about user was stored in the MySQL database.
+
+   **Image Classification Test** - IN-PROGRESS
+     We are able to upload an image but we are still working on the backend action of the 
+     the application so that it gives the correct classification of an image.
