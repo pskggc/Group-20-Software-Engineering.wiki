@@ -3,29 +3,30 @@ https://github.com/computationalmystic/semester-project/blob/master/sprint2.md
 # Group-20: RJI Semester Project
 Patrick Kunza, Austin Ibeh, and Jay Whang
 
-RJI Deep Learning technology created to classify an image as good or bad. If the image is **GOOD** it will be downloaded onto the user's web browser.  If the image is **BAD** it will be discarded from the web application.
+RJI Deep Learning technology created to classify an image as good or bad. If the image is **GOOD** it will be downloaded onto the user's web browser.  If the image is **BAD** it will be discarded from the web application. New features that are still in the development stage is creating a function that can take a folder of multiple images and rate several images at once. When a user uploads a file of images, deep learning will tag each image as good or bad.
 
 # General Design
 ## Functional Requirement - 2.0
 
-**Use Case: Login**
+1. **Use Case: Login**
    * Login credentials, username, and password is required to have access to the system.
        * Success
          If credentials are correct they are redirected to the main page. 
        * Failure
          If credentials are incorrect error message is displayed on UI.
    * New User Sign up, RJI users are able to sign up with the system filling in the required
-     fields which consist of a username, password, email, and RJI authentication password.
-     * RJI users can select the sign-up tab to create an account but they will need the RJI
-       authentication code which will be given to them via professor/staff.
+     fields which consist of a username, password, email, and name.
+     * RJI users can select the sign-up tab to create an account but they will need to use a 
+       university email in order to successfully use deep learning.
        * Success
          If authentication code is correct account will be created and the user is redirected 
          to the main page.
        * Failure
-         If authentication code is incorrect account error message will be displayed on UI.
+         If a user inputs a non-university email, an account error message will be displayed 
+         on UI.
 2. **Use Case: New User/Login Setup**
    * User Information, RJI users will be required to fill out four fields which include Full
-     name, Username, Password, and University password.
+     name, Username, Password, and University eamil.
      * Success
        RJI users fill in all required fields and then submit their information to our SQL
        database and they are then redirected to the main page to use the system's image
@@ -34,7 +35,7 @@ RJI Deep Learning technology created to classify an image as good or bad. If the
        If the RJI user does not fill in the required fields an error message will be 
        displayed on the UI and the required field that is missed is highlighted to be filled 
        out.
-       If the RJI user inputs the incorrect university password there will be an error 
+       If the RJI user inputs the incorrect university email there will be an error 
        message displayed on the UI and they will have a chance to try again.
 3. **Use Case: Photo Classification**
    * This is the main function of the system and will classify if an image is good or bad.
@@ -66,6 +67,19 @@ ERD
     )
 
 ## Design Documents
+
+       Link: [Design Documentation ](https://github.com/pskggc/Group-20-Software-Engineering/blob/master/Desing_Document.pdf)
+
+   ### System Requirments
+       1. Computer with internet access - Basic computer with decent internet access in order 
+          to maintain deep learning web application and provide necessary updates.
+       2. EC2 Instance account through Amazon Web Service - A web site to host our web 
+          application and make it easily accessible for RJI users to interact with.
+       3. MySQL Database - RDS Database is connected to the ec2 instance to handle large 
+          amounts of data. This data is stored and manipulated within RDS and can be accessed 
+          through the MySQL workbench. 
+       4. Python Web Classification Environment - The image classification function is on the 
+          the backend of the web site and this is where decisions are made on image quality. 
 
 ## Visual Design
 
