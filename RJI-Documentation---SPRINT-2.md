@@ -68,7 +68,7 @@ ERD
 
 ## Design Documents
 
-       Link: [Design Documentation ](https://github.com/pskggc/Group-20-Software-Engineering/blob/master/Desing_Document.pdf)
+Link: https://github.com/pskggc/Group-20-Software Engineering/blob/master/Desing_Document.pdf
 
    ### System Requirments
        1. Computer with internet access - Basic computer with decent internet access in order 
