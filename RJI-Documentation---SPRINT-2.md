@@ -24,7 +24,7 @@ RJI Deep Learning technology created to classify an image as good or bad. If the
          on UI.
 2. **Use Case: New User/Login Setup**
    * User Information, RJI users will be required to fill out four fields which include Full
-     name, Username, Password, and University eamil.
+     name, Username, Password, and University email.
      * Success
        RJI users fill in all required fields and then submit their information to our SQL
        database and they are then redirected to the main page to use the system's image
