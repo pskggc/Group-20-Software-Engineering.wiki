@@ -1,5 +1,3 @@
-https://github.com/computationalmystic/semester-project/blob/master/sprint2.md
-
 # Group-20: RJI Semester Project
 Patrick Kunza, Austin Ibeh, and Jay Whang
 
@@ -88,7 +86,7 @@ ERD
 ## Coding
 
    1. [DB Creation Schema](https://github.com/pskggc/Group-20-Software-Engineering/blob/master/webFiles/connect2.php) Lines 1-14 
-   2. 
+   2. [Dummy Data DB schema](https://github.com/pskggc/Group-20-Software-Engineering/blob/master/Database_Test.png)
    3. Application Files
       app.css
       connect.php
@@ -123,7 +121,7 @@ ERD
 
    **User Creation Test** - SUCCESS
      After filling in the required fields to create a user and then submitting user creation 
-     information about user was stored in the MySQL database.
+     information about the user was stored in the MySQL database.
 
    **Image Classification Test** - IN-PROGRESS
      We are able to upload an image but we are still working on the backend action of the 
