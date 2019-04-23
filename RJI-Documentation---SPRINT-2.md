@@ -88,9 +88,29 @@ ERD
 ## Coding
 
    1. [DB Creation Schema](https://github.com/pskggc/Group-20-Software-Engineering/blob/master/webFiles/connect2.php) Lines 1-14 
-   2.
-   3.
-   4.
+   2. 
+   3. Application Files
+      app.css
+      connect.php
+      connect2.php
+      createUser.php
+      createUser_form.php
+      db.conf
+      error.php
+      header.css
+      header.php
+      index.css
+      index.php
+      login.css
+      login.php
+      page1.php
+      signup.css
+   4. Appropriate Unit Testing
+      ### User Login Test - Testing if users can log in to the web application.
+      ### User Creation Test - Testing if new users can create a new account with deep 
+          learning.
+      ### Image Classification Test - Teaching deep learning what is good and bad so it is 
+          then able to make those decisions on its own. 
 
 ## Testing
 1. Unit Testing
