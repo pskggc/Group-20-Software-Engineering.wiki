@@ -83,10 +83,14 @@ ERD
 
 ## Visual Design
 
-Link
-visual/web
+[Visual Design Documentation](https://github.com/pskggc/Group-20-Software-Engineering/blob/master/Visual_Design.pdf)
 
 ## Coding
+
+   1. [DB Creation Schema](https://github.com/pskggc/Group-20-Software-Engineering/blob/master/webFiles/connect2.php) Lines 1-14 
+   2.
+   3.
+   4.
 
 ## Testing
 1. Unit Testing
