@@ -3,6 +3,10 @@ Patrick Kunza, Austin Ibeh, and Jay Whang
 
 RJI Deep Learning technology created to classify an image as good or bad. If the image is **GOOD** it will be downloaded onto the user's web browser.  If the image is **BAD** it will be discarded from the web application. New features that are still in the development stage is creating a function that can take a folder of multiple images and rate several images at once. When a user uploads a file of images, deep learning will tag each image as good or bad.
 
+## Deployment Environment
+
+   Link: http://ec2-52-14-244-154.us-east-2.compute.amazonaws.com/
+
 # General Design
 ## Functional Requirement - 2.0
 
