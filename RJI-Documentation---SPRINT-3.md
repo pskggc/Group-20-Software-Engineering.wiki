@@ -14,7 +14,6 @@ RJI Deep Learning technology created to classify an image as good or bad. If the
    **Affiliation:** RJI
 
    **Scenario:**
-
         When a Journalistic Photographer from RJI visits our web application they will 
      begin their experience on the login page. There they will create an account by   
      clicking the signup button. When they click the signup button they will be redirected  
