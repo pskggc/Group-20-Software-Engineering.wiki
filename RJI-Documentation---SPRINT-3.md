@@ -31,3 +31,17 @@ RJI Deep Learning technology created to classify an image as good or bad. If the
      results at the bottom of the UI.
 
 ## Open Issues - Remaining Work
+
+   1. **Docker Image** - Image rating and classification software that we are using from a 
+      GitHub repository. We are still working on installing packages and testing images.  
+
+   2. **Web Design** - Login, signup, and main page web application design. We have a basic 
+      design right now but the goal is to use bootstrap to create a better UI. 
+
+   3. **Backend Image Classification** - After learning more about docker and packages that 
+      are apart of our image rating system we will need to figure out how to connect the 
+      the rating system on the backend of the web application.
+
+   4. **Rating/Results Box** - On the main page we still need to create the AJAX function for 
+      loading in the results of an image(s). Instead of sending the user to another page to 
+      see the results information will appear at the bottom of the screen in the results box.
