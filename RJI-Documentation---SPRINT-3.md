@@ -10,8 +10,11 @@ RJI Deep Learning technology created to classify an image as good or bad. If the
 
 ## Persona Interaction
    **Persona 1:** Journalistic Photographer - New User
+
    **Affiliation:** RJI
+
    **Scenario:**
+
         When a Journalistic Photographer from RJI visits our web application they will 
      begin their experience on the login page. There they will create an account by   
      clicking the signup button. When they click the signup button they will be redirected  
@@ -19,7 +22,6 @@ RJI Deep Learning technology created to classify an image as good or bad. If the
      consist of first name, last name, university email, username, password, and re-type 
      password. After filling in the fields the Journalistic Photographer can click the submit 
      button which will create a user within our web application.
-
         After creating a user the Journalistic Photographer will be redirected to the main 
      page of the web application. There the RJI user can choose to log out from the system 
      that is located at the top left-hand corner of the web application. The RJI user can 
