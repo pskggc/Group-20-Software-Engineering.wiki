@@ -30,7 +30,7 @@ RJI Deep Learning technology created to classify an image as good or bad. If the
      can click the run button which will calculate the image(s) quality and display the 
      results at the bottom of the UI.
 
-## Open Issues - Remaining Work
+## Remaining Work
 
    1. **Docker Image** - Image rating and classification software that we are using from a 
       GitHub repository. We are still working on installing packages and testing images.  
