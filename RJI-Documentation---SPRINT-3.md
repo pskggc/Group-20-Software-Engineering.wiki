@@ -50,14 +50,19 @@ RJI Deep Learning technology created to classify an image as good or bad. If the
 
 developer-instructions.md file: https://github.com/pskggc/Group-20-Software-Engineering/blob/master/developer-instructions.md
 
-## End User Test
-   ### 1. User Test (1)
-   Issues -
-      Image Classification
+## End User Test - Issues
+   ### 1. User Test (1) - Roommate
+       Overall Note: "Creating an account and login into the system was very easy and everything was simple to use."
 
-   ### 2. User Test (2)
-   Issues -
+       Image Classifier - work in progress
+       Result Text Box - work in progress
+       
+   ### 2. User Test (2) - Track teammate
+       Overall Note: "The web application has a friendly UI and is overall awesome. I think after the image classifier is 
+                      fully implemented I would use it for my own photography."
 
+       Image Classifier - work in progress
+       Result Text Box - work in progress
 
 ## Image Classifier Technology
 
