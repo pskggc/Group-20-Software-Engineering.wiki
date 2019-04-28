@@ -45,3 +45,20 @@ RJI Deep Learning technology created to classify an image as good or bad. If the
    4. **Rating/Results Box** - On the main page we still need to create the AJAX function for 
       loading in the results of an image(s). Instead of sending the user to another page to 
       see the results information will appear at the bottom of the screen in the results box.
+
+## Developer Instructions
+
+developer-instructions.md file: https://github.com/pskggc/Group-20-Software-Engineering/blob/master/developer-instructions.md
+
+## End User Test
+   ### 1. User Test (1)
+   Issues -
+      Image Classification
+
+   ### 2. User Test (2)
+   Issues -
+
+
+## Image Classifier Technology
+
+**Link:** https://github.com/pskggc/Group-20-Software-Engineering/blob/master/our-classifier.md
