@@ -5,7 +5,7 @@ RJI Deep Learning technology created to classify an image as good or bad. If the
 
 ## Deployment Environment
 
-   Link: http://ec2-52-14-244-154.us-east-2.compute.amazonaws.com/
+   Link: http://ec2-52-14-244-154.us-east-2.compute.amazonaws.com/RJI%20Project/
 
 # General Design
 ## Functional Requirement - 2.0
